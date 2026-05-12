@@ -1,0 +1,30 @@
+{
+  "company": "Elite Builds LLC",
+  "segment_date": "2026-Q1",
+  "segments": {
+    "behavioural": {
+      "spending_pattern": "26.5% of outflows are growth-oriented; material spend is 27.5% of revenue.",
+      "cash_flow_health": "44.3% net margin vs 4% industry avg (11.1x outperformance).",
+      "expense_velocity": "Low (0.89) — stable, predictable outflows."
+    },
+    "demographics": {
+      "industry": "Construction – Residential",
+      "size": "Small (< 50 employees)",
+      "region": "Utah",
+      "revenue_tier": "$112,000/month"
+    },
+    "psychographics": {
+      "growth_mindset": "Reinvesting in capacity: $10K equipment down-payment, AutoCAD, local SEO.",
+      "brand_affinity": "AutoCAD, Intermountain Lumber, Steel Supply Co.",
+      "risk_posture": "Conservative — $5K savings transfers, equipment leasing over buying."
+    }
+  },
+  "positive_signals": [
+    "Resilience Alpha: 44.3% margin despite 15% industry cost surge; diversified vendors reduce supply-chain risk.",
+    "Growth Reinvestment: 26.5% of outflows ($17,850) directed to expansion and savings."
+  ],
+  "recommended_products": [
+    "Equipment Financing Line",
+    "Business Growth Line of Credit"
+  ]
+}
